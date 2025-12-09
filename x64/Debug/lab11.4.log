@@ -1,0 +1,6 @@
+﻿  lab11_4.cpp
+  lab11_4.h
+  main.cpp
+  Generating Code...
+x64\Debug\lab11_4.obj : warning LNK4042: object specified more than once; extras ignored
+  lab11.4.vcxproj -> C:\Users\Dell\source\repos\lab11.4\x64\Debug\lab11.4.exe
